@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Computer Science Quiz</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="firstsection">
+        <h1>🚀 Welcome to TechQuiz Arena</h1>
+        <p>Test your knowledge across core Computer Engineering subjects. Choose your challenge and level up!</p>
+    </div>
+    <div id="bg-anim"></div>
+    <div class="container animated-card">
+        <h1 class="glow">Computer Science Quiz</h1>
+        <div id="mode-selection">
+            <h2>Select Difficulty</h2>
+            <button class="mode-btn" onclick="selectMode('easy')">Easy</button>
+            <button class="mode-btn" onclick="selectMode('medium')">Medium</button>
+            <button class="mode-btn" onclick="selectMode('hard')">Hard</button>
+        </div>
+        <div id="subject-selection" style="display:none;">
+            <h2 id="subject-title">Select Subject</h2>
+            <div id="subject-grid">
+                <div class="subject-grid">
+
+                    <button class="subject-btn" onclick="selectSubject('Data Structures')">Data Structures</button>
+                    <button class="subject-btn" onclick="selectSubject('Algorithms')">Algorithms</button>
+                    <button class="subject-btn" onclick="selectSubject('Databases')">Databases</button>
+                    <button class="subject-btn" onclick="selectSubject('Operating Systems')">Operating Systems</button>
+                    <button class="subject-btn" onclick="selectSubject('Networking')">Networking</button>
+                    <button class="subject-btn" onclick="selectSubject('Programming Languages')">Programming
+                        Languages</button>
+                    <button class="subject-btn" onclick="selectSubject('Software Engineering')">Software
+                        Engineering</button>
+                    <button class="subject-btn" onclick="selectSubject('Web Development')">Web Development</button>
+                    <button class="subject-btn" onclick="selectSubject('Cybersecurity')">Cybersecurity</button>
+                    <button class="subject-btn" onclick="selectSubject('Artificial Intelligence')">Artificial
+                        Intelligence</button>
+                </div>
+
+            </div>
+            <button id="back-to-mode-btn" onclick="backToMode()">Back</button>
+        </div>
+        <div id="quiz" style="display:none;">
+            <div id="question"></div>
+            <div id="options"></div>
+            <div class="quiz-nav">
+                <button id="prev-btn" onclick="prevQuestion()">Previous</button>
+                <button id="next-btn" onclick="nextQuestion()">Next</button>
+                <button id="skip-btn" onclick="skipQuestion()">Skip</button>
+                <button id="back-btn" onclick="backToSubjects()">Back to Subjects</button>
+            </div>
+        </div>
+        <div id="result" style="display:none;"></div>
+    </div>
+
+
+    <footer>
+        <p>&copy; 2025 Computer Science Quiz. All rights reserved.</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+
+</html>
